@@ -1,0 +1,6 @@
+
+model_id: facebook/sam-vit-base
+opset: 17
+dynamic_batch: true
+image_size: 1024
+batch_profile: [1, 1, 2]

@@ -1,0 +1,33 @@
+
+# Core
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+tqdm>=4.66
+PyYAML>=6.0
+pandas>=2.2
+tabulate>=0.9
+pillow>=10.3
+
+# Diffusion / SAM / LLM
+diffusers>=0.28.0
+transformers>=4.42
+accelerate>=0.30
+safetensors>=0.4
+
+# Quantization
+bitsandbytes>=0.43.0
+
+# ONNX / Runtimes / TRT
+onnx>=1.15.0
+onnxsim>=0.4.36
+onnxruntime-gpu>=1.18.0
+
+# TensorRT + PyCUDA (ensure TensorRT installed from NVIDIA)
+pycuda>=2024.1
+
+# Datasets / metrics
+datasets>=2.19
+lpips>=0.1.4
+scikit-image>=0.24.0
+opencv-python>=4.9

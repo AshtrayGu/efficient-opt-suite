@@ -1,0 +1,10 @@
+
+opset: 17
+dynamic_batch: true
+batch_profile: [1, 2, 4]
+input_hw: [4, 64, 64]
+workspace_gb: 8
+calib:
+  batch: 16
+  images: 300
+  cache: results/artifacts/sd15_unet_calib.cache

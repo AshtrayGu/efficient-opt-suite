@@ -1,0 +1,5 @@
+
+opset: 17
+dynamic_batch: true
+batch_profile: [1, 16, 64]
+input_shape: [16, 77, 768]  # demo export path for encoder forward

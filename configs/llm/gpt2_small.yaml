@@ -1,0 +1,6 @@
+
+bnb8: true
+bnb4: false
+opset: 17
+seq_len: 128
+batch_profile: [1, 4, 8]

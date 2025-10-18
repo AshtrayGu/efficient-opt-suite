@@ -1,0 +1,9 @@
+
+seed: 1337
+device: cuda
+image_size: 512
+steps: 20
+prompts:
+  - "a photo of a black-bone chicken in a farm, high detail, 4k"
+  - "a macro photo of a flower, bokeh, 4k"
+  - "an astronaut riding a horse, cinematic lighting"
