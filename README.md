@@ -69,7 +69,7 @@ bash scripts/sd15_unet_journey.sh
 bash scripts/sam_journey.sh
 ```
 **What it does**
-1. Export SAM to ONNX (dynamic batch)
+1. Export SAM vision backbone to ONNX (dynamic batch)
 2. Run **ONNX Runtime CUDA** benchmark
 3. Try **TensorRT FP16** build (coverage may vary by TRT version)
 
@@ -109,7 +109,7 @@ Metrics include:
 ## 6. Known Notes
 
 - SAM / ViT & LLM operators in TensorRT can vary by version. ORT CUDA path is robust; TRT FP16 is attempted where coverage permits.
-- The UNet export path in this repo targets the robust conv path. For full diffusion graph deployment, consider the latest diffusers export utilities or pipeline‑level exporters with tight version pinning.
+- The UNet export path in this repo exports latent + timestep + encoder hidden states for a faithful conditioned UNet forward. For full diffusion graph deployment, consider the latest diffusers export utilities or pipeline‑level exporters with tight version pinning.
 
 ---
 
